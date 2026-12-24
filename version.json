@@ -1,6 +1,6 @@
 {
-  "version": "3.7.8.1",
-  "url": "https://github.com/Oceanli1587/XIAOZHI-AI---PERSONAL-OCEANLI/releases/download/v3.7.8/Xiaozhi-3.7.8.1-20261224-xmas-r9.apk",
-  "sha256": "d1613947f3b9845a58b6ef9426f1dcb893cfbfeb4658fba7d24b54835799a1f7",
+  "version": "3.7.8",
+  "url": "https://github.com/Oceanli1587/XIAOZHI-AI---PERSONAL-OCEANLI/releases/download/v3.7.8/Xiaozhi-3.7.8-20261224-xmas-r8.apk",
+  "sha256": "37fbef63e15c600a6496b9eee8847e1a8be9f86219de1c034c0cb3e4eb7b159a",
   "log": "1.新增LIve2D 沐阳 形象， 竖屏背景模式：背景、竖屏单行显示. 2.新增「本地技能」板块（ LIVE2D 舞蹈 + 在线音乐播放·下版本开放） 3.新增圣诞客厅背景与圣诞舞. 4.环境待机动作：聆听满 10 秒无对话，自动轮播「窗边看窗外 / 沙发坐姿」，检测到声音即起身回待机"
 }
