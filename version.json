@@ -1,6 +1,6 @@
 {
   "version": "3.8.2",
   "url": "https://github.com/Oceanli1587/XIAOZHI-AI---PERSONAL-OCEANLI/releases/download/v3.8.2/Xiaozhi-3.8.2-20270102.apk",
-  "sha256": "33ae2f8c83e64e2c203f8993826f0ea3a2fc6e8d690c089051dc2ab29db65242",
+  "sha256": "23a3ad1d08bc0fff9b7fe302e4b30adc526e972a3839e628ea4af8e39b847d8b",
   "log": "1.沐月形象 Bug 修复：去掉发顶白色描边、待机正脸嘴形改为居中对称、眨眼闭眼不再偏斜且眼周无阴影块. 2.横屏优化：通用设置改为独立整页二级页（只有一个返回箭头），修掉横屏点进通用设置闪退. 3.与服务器握手对齐 ESP32-P4 固件 2.6.1：补齐 hello 设备信息与 OTA 预检激活、补下行消息与 MCP 接口，服务器下发的视觉地址与令牌可正确接收并复用. 4.语音交互优化：接入服务器端 VAD（realtime 判停 + 本地兜底），告别下线后不再强制重连"
 }
